@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schedule>
+    <lesson>
+        <section>Футбол</section>
+        <day>Понедельник</day>
+        <time>18:00</time>
+        <coach>Иванов А.С.</coach>
+        <place>Зал №1</place>
+    </lesson>
+    <lesson>
+        <section>Волейбол</section>
+        <day>Вторник</day>
+        <time>17:30</time>
+        <coach>Петрова М.И.</coach>
+        <place>Зал №2</place>
+    </lesson>
+    <lesson>
+        <section>Баскетбол</section>
+        <day>Суббота</day>
+        <time>10:00</time>
+        <coach>Сидоров К.П.</coach>
+        <place>Зал №1</place>
+    </lesson>
+    <lesson>
+        <section>Плавание</section>
+        <day>Среда</day>
+        <time>09:00</time>
+        <coach>Кузнецова О.В.</coach>
+        <place>Бассейн</place>
+    </lesson>
+</schedule>
